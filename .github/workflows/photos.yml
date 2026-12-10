@@ -1,0 +1,30 @@
+# Rapatrie les photos de l'ancien site Wix (liste dans photos.txt) dans le dossier img/
+name: Rapatrier les photos
+on:
+  push:
+    paths: ['photos.txt', '.github/workflows/photos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger
+        run: |
+          grep -v '^#' photos.txt | while read -r chemin id transfo; do
+            [ -z "$chemin" ] && continue
+            [ -f "$chemin" ] && continue
+            mkdir -p "$(dirname "$chemin")"
+            ext="${chemin##*.}"
+            curl -fsSL --retry 3 "https://static.wixstatic.com/media/$id/v1/$transfo,q_82/photo.$ext" -o "$chemin" || echo "ÉCHEC $chemin"
+          done
+          find img -type f | wc -l
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add img
+          git diff --cached --quiet || git commit -m "Photos rapatriées depuis Wix"
+          git push
