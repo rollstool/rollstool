@@ -142,3 +142,12 @@ h3{font-size:1.7rem}
 .pied .bas{margin-top:2rem;font-size:.85rem}
 .apparait{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.apparait.vu{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.apparait{opacity:1;transform:none}html{scroll-behavior:auto}}
+.banniere{background:#000}
+.banniere img{width:100%;height:auto;max-height:78vh;object-fit:cover;object-position:center top}
+.intro-accueil{padding:2.5rem 0 3rem;background:linear-gradient(180deg,#000,var(--nuit))}
+.intro-accueil h1{font-size:clamp(3rem,8vw,6rem)}.intro-accueil h1 em{font-style:normal;color:var(--or)}
+.intro-accueil .chapo{font-size:1.2rem;max-width:40rem;color:#e9e0ee;margin:0 0 1.6rem}
+.intro-accueil .actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.membre img{height:auto}
+.galerie img,.vignettes img{height:100%}
+.cadre img{height:auto}

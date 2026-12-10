@@ -1,7 +1,6 @@
 # chemin  identifiant_wix  transformation
 img/logo.png d6efdd_d94e363465234c7ca1fb668b802bb043~mv2.png fit/w_800,h_800
-img/scene.png d6efdd_7e3d22879a23400b99fa805e153d8173~mv2_d_3552_1883_s_2.png fit/w_2400,h_2400
-img/groupe.png d6efdd_70a3947b18d84437ad899b989b1ede6f~mv2_d_1815_1607_s_2.png fit/w_1400,h_1400
+img/scene.jpg d6efdd_7e3d22879a23400b99fa805e153d8173~mv2_d_3552_1883_s_2.png fit/w_2400,h_2400
 img/membres/1.jpg d6efdd_5a5f100e2f1e461db30e7f7afbf79e26~mv2.jpg fill/w_700,h_700,al_c
 img/membres/2.jpg d6efdd_287164592dae4dccbf2ac15a31e7c03d~mv2.jpg fill/w_700,h_700,al_c
 img/membres/3.jpg d6efdd_44231feb970f4c798b3921bb953f1e85~mv2_d_1508_1509_s_2.jpg fill/w_700,h_700,al_c
